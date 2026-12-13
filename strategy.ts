@@ -23,7 +23,7 @@ import {
 /** Tunable knobs, all in one place so a graded variant is a small edit. */
 export const PARAMS = {
   /** Oldest age (slots since create) at which a first buy may still be decided. */
-  maxAgeSlots: 10,
+  maxAgeSlots: 1,
   /** Lamports to aim for per coin (each reply is still capped at 1% of real SOL). */
   stakeLamports: 50_000_000,
   /** Smallest single buy worth paying the tx fee for. */

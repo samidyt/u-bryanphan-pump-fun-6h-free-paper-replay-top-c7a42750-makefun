@@ -11,7 +11,7 @@ A deterministic paper-trading bot for the [Pump.fun 6h Free Paper Replay: Top 10
 Birth sniper with a rug filter and value-based exits (`strategy.ts`, a pure function
 of the hello message and the batches — no clock, no randomness, no I/O):
 
-- Watches every coin from its CreateEvent and buys within 10 slots of creation, once
+- Watches every coin from its CreateEvent and buys within 1 slot of creation, once
   the curve holds at least 1 SOL of real reserves and the opening tape is clean: the
   creator has not sold, **exactly 4 distinct early buyers** have piled in, and others
   have sold at most 50% of what was bought.
